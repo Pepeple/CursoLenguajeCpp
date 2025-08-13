@@ -118,7 +118,8 @@ int main(){
     funcion();
     int sumaR = suma(10,10);
     cout<<"la suma es: "<< sumaR <<endl;
-    cout<<"la suma es: "<< suma(5,5) <<endl;
+    int suma1=5,suma2=5;
+    cout<<"la suma es: "<< suma(suma1,suma2) <<endl;
     cout<<"la suma es: "<< suma(2,2) <<endl;
     return 0;
 }
@@ -129,5 +130,6 @@ void funcion(){
     cout<<"tengo un retorno"<<endl;
 }
 int suma(int a, int b){
+    
     return a+b;
 }
