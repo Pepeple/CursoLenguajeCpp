@@ -29,6 +29,7 @@ int main(){
     int *puntero = &a;
     cout<<puntero<<endl;
     cout<<*puntero<<endl;
+
     imprimir(puntero);
 
     //apuntadores con arreglos

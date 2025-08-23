@@ -11,9 +11,6 @@ struct persona
     int altura;
     char genero;
 
-    
-   
-
 }persona1,persona2={"daniela","vazquez",20,155};
 
 struct personajesdelol
@@ -45,7 +42,7 @@ int main(){
     opesinsentido = personaje3.barra || personaje2.barra;
     cout<<"la multiplicacion es: "<<mulsinsentido<<endl;
     cout<<"la operacion es: "<<opesinsentido<<endl;
-
+    
 
 
     persona1.altura = 175;
